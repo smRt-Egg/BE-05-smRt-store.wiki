@@ -3,7 +3,7 @@
 
 ![image](https://github.com/smRt-Egg/BE-05-smRt-store/assets/63526857/3e4b2854-57e3-45ba-952c-ff8c607774d1)
 # 💡 프로젝트 소개
-## 익스피리언스 스마트스토어
+## "디지털 익스피어런스: 스마트 스토어의 멋진 세계"
 
 ### 세상을 탐험하는 SmartStore만의 따뜻한 라떼 감성을 느껴봐요😊
 
