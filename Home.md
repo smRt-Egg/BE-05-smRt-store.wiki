@@ -19,10 +19,18 @@
 * 쿠폰을 발급하고 사용자에게 지급할 수 있어요!
 * 주문 중 일부 상품을 구매 취소할 수 있어요!
 
+
+---
+
+
 # 👨‍👩‍👧‍👦 팀원 소개
 | Name | <center>[소승수](https://github.com/voidmelody)</center>| <center>[김용상](https://github.com/YongNyeo)</center> | <center>[김주환](https://github.com/happyjamy)</center> | <center>[이경민](https://github.com/tidavid1)</center> | <center>[임수진](https://github.com/suzzingv)</center> | <center>[홍지인](https://github.com/JIN-076)</center> |
 | --- | --- | --- | --- | --- | --- | --- |
 | Profile | <img width="100px" src="https://github.com/voidmelody.png" /> | <img width="100px" src="https://github.com/YongNyeo.png" /> | <img width="100px" src="https://github.com/happyjamy.png" /> | <img width="100px" src="https://github.com/tidavid1.png" /> | <img width="100px" src="https://github.com/suzzingv.png" /> | <img width="100px" src="https://github.com/JIN-076.png" /> |
+
+
+---
+
 
 # 📚 기술 스택
   <img src="https://img.shields.io/badge/java-FF4800?style=for-the-badge&logo=java&logoColor=white"> 
